@@ -1,7 +1,26 @@
+/* ===== Entire page background ===== */
 body {
-  background: linear-gradient(to bottom, #0c122c, #1e2c69);
+  margin: 0;                  /* removes default spacing */
+  min-height: 100vh;          /* ensures full viewport height */
+
+  /* Desktop background image */
+  background-image: url('images/bg-desktop.png');
+  background-size: cover;      /* makes image cover entire page */
+  background-position: center; /* centers the image */
+  background-repeat: no-repeat;
+
+  /* Fallback gradient if image fails to load */
+  background-color: #0c122c;
 }
 
+/* ===== Mobile background ===== */
+@media (max-width: 768px) {
+  body {
+    background-image: url('images/bg-mobile.png');
+  }
+}
+
+/* ===== Progress bar styling remains unchanged ===== */
 .progress-bar {
   background: linear-gradient(to right, #ffa399, #ff4d97);
 }
