@@ -1,0 +1,7 @@
+body {
+  background: linear-gradient(to bottom, #0c122c, #1e2c69);
+}
+
+.progress-bar {
+  background: linear-gradient(to right, #ffa399, #ff4d97);
+}
