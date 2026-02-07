@@ -24,3 +24,32 @@ body {
 .progress-bar {
   background: linear-gradient(to right, #ffa399, #ff4d97);
 }
+/* --- Storage Bubble Floating Logic --- */
+.storage-bubble {
+    position: absolute;
+    top: -50px;       /* This pulls it above the top of the card */
+    right: 40px;      /* This moves it toward the right side */
+    background: white;
+    padding: 15px 25px;
+    border-radius: 10px 10px 0 10px; /* Curves three corners, leaves bottom-right sharp */
+    display: flex;
+    align-items: center;
+    z-index: 10;      /* Ensures it sits on top of the card */
+}
+
+/* This creates the little white triangle tail at the bottom right */
+.storage-bubble::after {
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    right: 0;
+    border-width: 20px 20px 0 0;
+    border-style: solid;
+    border-color: white transparent transparent transparent;
+}
+
+/* Fix for the numbers inside the bubble */
+.storage-bubble .fs-1 {
+    color: #0c122c !important; /* Dark blue for the "185" */
+    line-height: 1;
+}
