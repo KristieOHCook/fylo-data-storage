@@ -65,4 +65,17 @@ body {
 .bg-secondary p strong {
     font-weight: 700 !important;
     color: #ffffff !important;
+}/* Styling the boxes behind the icons */
+.icon-box {
+    background-color: #0c122c; /* The very dark blue from the main background */
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px; /* Gives them the slightly rounded look */
+}
+
+.icon-box img {
+    width: 20px; /* Ensures the icons don't touch the edges of the box */
 }
