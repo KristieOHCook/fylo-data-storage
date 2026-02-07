@@ -1,12 +1,13 @@
 /* ===== Entire page background ===== */
 body {
-  margin: 0;                  /* removes default spacing */
-  min-height: 100vh;          /* ensures full viewport height */
+  margin: 0;                 
+  min-height: 100vh;          
 
   /* Desktop background image */
+  background-color: #0c122c !important;
   background-image: url('images/bg-desktop.png');
-  background-size: cover;      /* makes image cover entire page */
-  background-position: center; /* centers the image */
+  background-size: cover;      
+  background-position: bottom; 
   background-repeat: no-repeat;
 
   /* Fallback gradient if image fails to load */
@@ -24,20 +25,20 @@ body {
 .progress-bar {
   background: linear-gradient(to right, #ffa399, #ff4d97);
 }
-/* --- Storage Bubble Floating Logic --- */
+/* --- Bubble Floating Logic --- */
 .storage-bubble {
     position: absolute;
-    top: -50px;       /* This pulls it above the top of the card */
-    right: 40px;      /* This moves it toward the right side */
+    top: -50px;       
+    right: 30px;     
     background: white;
     padding: 15px 25px;
-    border-radius: 10px 10px 0 10px; /* Curves three corners, leaves bottom-right sharp */
-    display: flex;
+    border-radius: 10px 10px 0 10px; 
     align-items: center;
-    z-index: 10;      /* Ensures it sits on top of the card */
+    display: flex;
+    z-index: 10;      
 }
 
-/* This creates the little white triangle tail at the bottom right */
+/* The little white triangle tail */
 .storage-bubble::after {
     content: "";
     position: absolute;
@@ -50,6 +51,9 @@ body {
 
 /* Fix for the numbers inside the bubble */
 .storage-bubble .fs-1 {
-    color: #0c122c !important; /* Dark blue for the "185" */
+    color: #0c122c !important; 
     line-height: 1;
+}/* 2. Card Color Fix: Matches the deep blue in the design */
+.bg-secondary {
+    background-color: #1d2c67 !important; 
 }
