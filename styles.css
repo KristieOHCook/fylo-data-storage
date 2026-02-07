@@ -53,7 +53,16 @@ body {
 .storage-bubble .fs-1 {
     color: #0c122c !important; 
     line-height: 1;
-}/* 2. Card Color Fix: Matches the deep blue in the design */
+
+}/* Card Color Fix: Matches the deep blue in the design */
 .bg-secondary {
     background-color: #1d2c67 !important; 
+}/* Specifically targeting the storage text to ensure white color and bolding */
+.bg-secondary p {
+    color: #ffffff !important;
+}
+
+.bg-secondary p strong {
+    font-weight: 700 !important;
+    color: #ffffff !important;
 }
