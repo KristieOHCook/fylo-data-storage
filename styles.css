@@ -54,9 +54,12 @@ body {
     color: #0c122c !important; 
     line-height: 1;
 
-}/* Card Color Fix: Matches the deep blue in the design */
+}
+
+/* Card Color Fix: Matches the deep blue in the design */
 .bg-secondary {
     background-color: #1d2c67 !important; 
+
 }/* Specifically targeting the storage text to ensure white color and bolding */
 .bg-secondary p {
     color: #ffffff !important;
@@ -65,17 +68,36 @@ body {
 .bg-secondary p strong {
     font-weight: 700 !important;
     color: #ffffff !important;
-}/* Styling the boxes behind the icons */
+}
+
+/* Styling of the boxes behind the icons */
 .icon-box {
-    background-color: #0c122c; /* The very dark blue from the main background */
+    background-color: #0c122c; 
     width: 45px;
     height: 45px;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 10px; /* Gives them the slightly rounded look */
+    border-radius: 10px; 
 }
 
 .icon-box img {
-    width: 20px; /* Ensures the icons don't touch the edges of the box */
+    width: 20px; 
+}/* --- Progress Bar "White Tip" (The Dot) --- */
+.progress-bar {
+    position: relative; /* This allows the dot to "stick" to the bar */
+    overflow: visible;  /* Ensures the dot doesn't get cut off */
+}
+
+.progress-bar::after {
+    content: "";
+    position: absolute;
+    right: 2px;         /* Moves it slightly inside the end of the pink bar */
+    top: 50%;
+    transform: translateY(-50%);
+    width: 10px;        /* Size of the white dot */
+    height: 10px;       /* Size of the white dot */
+    background-color: white;
+    border-radius: 50%; /* Makes it a circle */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
 }
